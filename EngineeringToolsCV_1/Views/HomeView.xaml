@@ -22,7 +22,7 @@
                         Margin="0,20"/>
                
                 <TextBlock 
-                    Text="{StaticResource TextStartSeite}" 
+                    Text="{DynamicResource TextStartSeite}" 
                     FontSize="20" 
                     Foreground="Blue"
                     Width="300"
@@ -30,7 +30,7 @@
                 <controls:IconButton
                     Command="{Binding NavigateLoginCommand}"
                     Width="200" 
-                    Text="{StaticResource ButtonStarten}" 
+                    Text="{DynamicResource ButtonStarten}" 
                     Height="70" 
                     PathData="{StaticResource Power-button}"
                     Background="RoyalBlue"

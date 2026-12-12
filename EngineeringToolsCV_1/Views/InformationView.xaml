@@ -38,7 +38,7 @@
                 Height="40"
                 CornerRadius="10"
                 VerticalAlignment="Top"/>
-               <TextBlock Text="personal Data" 
+		<TextBlock Text="{DynamicResource LabelPersonalData}" 
                    VerticalAlignment ="Top" 
                    HorizontalAlignment="Center"  
                    FontSize="22"
@@ -60,7 +60,7 @@
                         Margin="-20,12,25,2"
                         Foreground="CornflowerBlue"/>
 
-        <GroupBox Header="{StaticResource GroupLabelPersonalDaten}" 
+        <GroupBox Header="{DynamicResource GroupLabelPersonalDaten}" 
               FontWeight="Normal"
               FontSize="18"
               BorderBrush="Gray"
@@ -68,7 +68,7 @@
               Margin="0,52,0,65">
             <Grid >
                 
-                <Label Content="{StaticResource LabelTitle}"
+                <Label Content="{DynamicResource LabelTitle}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                     Margin="20,0,0,0"
@@ -88,7 +88,7 @@
                     BorderBrush="{Binding ColorTitle}"/>
                 
                 <Label
-                   Content="{StaticResource LabelNachname}"
+                   Content="{DynamicResource LabelNachname}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -106,7 +106,7 @@
                      Text="{Binding Path=StrName}"
                      BorderBrush="{Binding ColorName}"/>
                 <Label
-                   Content="{StaticResource LabelVorname}"
+                   Content="{DynamicResource LabelVorname}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -126,7 +126,7 @@
                      BorderBrush="{Binding ColorVorname}"/>
 
                 <Label
-                  Content="{StaticResource LabelStraße}"
+                  Content="{DynamicResource LabelStraße}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -144,7 +144,7 @@
                    Text="{Binding Path=StrStraße}"
                      BorderBrush="{Binding ColorStraße}"/>
                 <Label
-                  Content="{StaticResource LabelStraßnummer}"
+                  Content="{DynamicResource LabelStraßnummer}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -163,7 +163,7 @@
                     Text="{Binding Path=StrNummer}"
                      BorderBrush="{Binding ColorNummer}"/>
                 <Label
-                   Content="{StaticResource LabelPostleitzahl}"
+                   Content="{DynamicResource LabelPostleitzahl}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -230,7 +230,7 @@
                 PathData="{StaticResource Reload}"
                 Background="RoyalBlue"
                 Foreground="White"
-                Text="{StaticResource ButtonFotoHerunterladen}"
+                Text="{DynamicResource ButtonFotoHerunterladen}"
                 FontSize="25"
                 VerticalAlignment="Top"
                  HorizontalAlignment="Right"
@@ -245,7 +245,7 @@
                    Width="200"
                    Height="30"
                    Margin="20,360,0,0" Grid.ColumnSpan="2" 
-                   Content="{StaticResource LabelGeburtsdatum}"/>
+                   Content="{DynamicResource LabelGeburtsdatum}"/>
                 
                 <DatePicker      
                    x:Name="txtDate"
@@ -259,7 +259,7 @@
                      BorderBrush="{Binding ColorDate}"/>
 
                 <Label
-                   Content="{StaticResource LabelGeburtsort}"
+                   Content="{DynamicResource LabelGeburtsort}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -280,7 +280,7 @@
                      BorderBrush="{Binding ColorBirth}"/>
 
                 <Label
-                   Content="{StaticResource LabelEmail}"
+                   Content="{DynamicResource LabelEmail}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -319,7 +319,7 @@
                 BorderBrush="Gray" 
                 BorderThickness="2" 
                 Height="40" 
-                Text="{StaticResource ButtonSuchen}"
+                Text="{DynamicResource ButtonSuchen}"
                 PathData="{StaticResource Research }" 
                 Background="RoyalBlue" 
                 Foreground="AliceBlue"  
@@ -335,7 +335,7 @@
                 BorderBrush="Gray" 
                 BorderThickness="2" 
                 Height="40" 
-                Text="{StaticResource ButtonSpeichern}"
+                Text="{DynamicResource ButtonSpeichern}"
                 PathData="{StaticResource Save}" 
                 Background="RoyalBlue" 
                 Foreground="AliceBlue"  
@@ -352,7 +352,7 @@
                 BorderBrush="Gray" 
                 BorderThickness="2" 
                 Height="40" 
-                Text="{StaticResource ButtonEntfernen}"
+                Text="{DynamicResource ButtonEntfernen}"
                 PathData="{StaticResource Close-Icon}" 
                 Background="RoyalBlue" 
                 Foreground="AliceBlue"  

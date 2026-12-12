@@ -77,15 +77,14 @@
 
            <ComboBox
             Width="65"
-            Height="25"
-            DisplayMemberPath="Id"
+            Height="22"
+            DisplayMemberPath="Name"
             SelectedItem="{Binding Path=SelectedCulture}"
             ItemsSource="{Binding CultureList}"
-            SelectionChanged="ComboBox_SelectionChanged"
             Name="CultureComboBox"
             HorizontalAlignment="Left"
             BorderBrush="AliceBlue"
-            Margin="545,-185,0,560"/>
+            Margin="545,-183,0,560"/>
 
            <controls:IconButton 
             VerticalAlignment="Top"

@@ -6,11 +6,13 @@ using EngineeringToolsCV_1.Models;
 using EngineeringToolsCV_1.Service;
 using EngineeringToolsCV_1.Store;
 using EngineeringToolsCV_1.Views;
+using Newtonsoft.Json.Linq;
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Windows.Input;
 
 namespace EngineeringToolsCV_1.ViewModels
@@ -23,7 +25,10 @@ namespace EngineeringToolsCV_1.ViewModels
         private HomeViewModel homeViewModel;
         private ObservableCollection<Culture> cultureList;
         private Culture selectedCulture;
-        private MUser _mUser;
+
+		 private readonly ILanguageServices _languageService;
+
+		private MUser _mUser;
         private IFileDialogService _FileDialogService;
 	     private INavigationBarService _navigationBarService;
 	     private IMessageService _messageService;
@@ -46,8 +51,10 @@ namespace EngineeringToolsCV_1.ViewModels
             {
                 this.selectedCulture = value;
                 OnPropertyChanged(nameof(SelectedCulture));
-            }
-        }
+				if (value != null)
+					_languageService.SetLanguage(value.Id);
+			}
+		}
 
         public ObservableCollection<Culture> CultureList
         {
@@ -88,9 +95,11 @@ namespace EngineeringToolsCV_1.ViewModels
                              MUser mUser,
                              MStudentWorkInfo mStudentWorkInfo,
                              IUserInfo userInfo,
-                             IFileDialogService fileDialogService)
+                             IFileDialogService fileDialogService,
+									  ILanguageServices languageService)
         {
-           this._FileDialogService = fileDialogService;
+			   this._languageService = languageService;
+			   this._FileDialogService = fileDialogService;
             this._navigationstore = navigationStore;
             this._messageService = messageService;
 			   this._navigationBarService = navigationBarService;
@@ -112,8 +121,10 @@ namespace EngineeringToolsCV_1.ViewModels
 
             var culture = CultureList[0];
             SelectedCulture = culture;
+			   //this._languageService.SetLanguage(culture.Id);
 
-            _navigationstore.CurrentViewModelChanged += OnCurrentViewModelChanged;
+
+			_navigationstore.CurrentViewModelChanged += OnCurrentViewModelChanged;
         }
     
         private void executeCommand(NavigationStore navigationStore)

@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace EngineeringToolsCV_1.Language
+namespace EngineeringToolsCV_1.Models
 {
     public class Culture
     {

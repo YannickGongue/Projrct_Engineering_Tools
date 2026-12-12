@@ -4,6 +4,7 @@ using EngineeringToolsCV_1.Store;
 using EngineeringToolsCV_1.ViewModels;
 using EngineeringToolsCV_1.Views;
 using EngineeringToolsCV_1.DatabaseManager;
+using EngineeringToolsCV_1.Language;
 using System;
 using System.Configuration;
 using System.Windows;
@@ -26,7 +27,6 @@ namespace EngineeringToolsCV_1
         private string connectionString;
                 
         private readonly IServiceProvider _serviceProvider;
-
 
       public App()
       {
@@ -52,6 +52,7 @@ namespace EngineeringToolsCV_1
 			services.AddDbContext<StudentContext>(options => options.UseSqlServer(strConnectionString + ";MultipleActiveResultSets=True"));
 			services.AddSingleton<NavigationStore>();
 			services.AddSingleton<MainWindow>();
+			services.AddSingleton<ILanguageServices, LanguageService>();
 
 			services.AddTransient<MUser>();
 			services.AddTransient<MStudentInformations>();

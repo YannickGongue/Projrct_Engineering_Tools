@@ -3,9 +3,10 @@
                     xmlns:system="clr-namespace:System;assembly=System.Runtime">
 
     <!-- Dashboard -->
-    <system:String x:Key="LabelInformation" >Information</system:String>
+    <system:String x:Key="LabelInformation">Information</system:String>
     <system:String x:Key="LabelBerufserfahrung" >Berufserfahrung</system:String>
-    <system:String x:Key="LabelProjekt">Projekt</system:String>
+    <system:String x:Key="LabelProjekt">c:\users\vamic\source\repos\project_tools\projrct_engineering_tools\engineeringtoolscv_1\language\language.de.xaml
+Projekt</system:String>
     <system:String x:Key="LabelAusbildung">Ausbildung</system:String>
     <system:String x:Key="LabelQualifikation">Qualifikation</system:String>
     <system:String x:Key="LabelSozialeMedien">Soziale Medien</system:String>
@@ -25,9 +26,11 @@
     <system:String x:Key="LinkButtonBenutzerRegistrieren">Benutzer registrieren</system:String>
     <system:String x:Key="LinkButtonBenutzerResetzen">Benutzer resetzen</system:String>
     <system:String x:Key="TextStartSeite">Die Erstellung Ihres besten Lebenslaufs</system:String>
+	<system:String x:Key="HyperlinkPasswordVergessen">Passwort vergessen</system:String>
+	<system:String x:Key="HyperlinkUserRegistrieren">Benutzer registrieren</system:String>
 
-    <!-- Personal Data -->
-    <system:String x:Key="LabelPersonalData">Personal Data</system:String>
+	<!-- Personal Data -->
+    <system:String x:Key="LabelPersonalData">Personal Daten</system:String>
     <system:String x:Key="LabelNachname">Nachname* :</system:String>
     <system:String x:Key="LabelVorname">Vorname* :</system:String>
     <system:String x:Key="LabelEmail">Email* :</system:String>
@@ -79,20 +82,8 @@
 	<system:String x:Key="txtFormation">Ausbildung</system:String>
 	<system:String x:Key="txtInteressen">Interessen</system:String>
 	<system:String x:Key="txtActivities"> Aktivitäten</system:String>
-	<system:String x:Key="txtConfiguration"> Konfiguration</system:String>
-
-
-
-
-	<system:String x:Key="ButtonDelete"> Berufserfahrung löschen </system:String>
-
-
-
-
-
-
-
-
+	<system:String x:Key="txtConfiguration">Konfiguration</system:String>
+	<system:String x:Key="ButtonDelete">Berufserfahrung löschen</system:String>
 
 
 </ResourceDictionary>

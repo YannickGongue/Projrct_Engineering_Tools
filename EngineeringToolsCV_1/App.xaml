@@ -7,8 +7,8 @@
             <ResourceDictionary.MergedDictionaries>
                 <ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Themes/Generic.xaml"/>
                 <ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Themes/Geometry.xaml"/>
-                <ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Language/Language_DE.xaml"/>
-                <ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Language/Language_EN.xaml"/>
+                <ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Language/Language.de.xaml"/>
+                <!--<ResourceDictionary Source="pack://application:,,,/EngineeringToolsCV_1;component/Language/Language.en.xaml"/>-->
             </ResourceDictionary.MergedDictionaries>
         </ResourceDictionary>
     </Application.Resources>

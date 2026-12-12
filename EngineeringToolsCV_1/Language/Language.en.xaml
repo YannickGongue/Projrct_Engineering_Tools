@@ -22,7 +22,9 @@
     <system:String x:Key="LinkButtonBenutzerRegistrieren">Register users</system:String>
     <system:String x:Key="LinkButtonBenutzerResetzen">Reset user</system:String>
     <system:String x:Key="TextStartSeite">Starting to Create your Best CV</system:String>
-    <!-- Personal Data -->
+	<system:String x:Key="HyperlinkPasswordVergessen">Password forgotten</system:String>
+	<system:String x:Key="HyperlinkUserRegistrieren">Register user</system:String>
+	<!-- Personal Data -->
     <system:String x:Key="LabelPersonalData">Personal Data</system:String>
     <system:String x:Key="LabelTitle">Title* :</system:String>
     <system:String x:Key="LabelNachname">Last Name* :</system:String>
