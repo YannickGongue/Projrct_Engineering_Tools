@@ -43,7 +43,7 @@
                 Foreground="RoyalBlue"/>
 		<controls:IconButton 
             Height="175" 
-            Text="Information"
+            Text="{DynamicResource LabelInformation}"
             PathData="{StaticResource Information}" 
 			   IconHeight="56"
 			   IconWidth="56"
@@ -64,8 +64,8 @@
             Command="{Binding InfoCommand}"
             CommandParameter="Information"
 			  />
-         <controls:IconButton 
-            Text="{StaticResource LabelBerufserfahrung}"
+           <controls:IconButton 
+            Text="{DynamicResource LabelBerufserfahrung}"
             CornerRadius="15" 
             PathData="{StaticResource file-info}" 
 			   IconHeight="56"
@@ -87,8 +87,8 @@
             Command="{Binding BerufCommand}"
             CommandParameter="Beruf"/>
 		 
-           <controls:IconButton 
-               Text="{StaticResource LabelProjekt}" 
+             <controls:IconButton 
+               Text="{DynamicResource LabelProjekt}" 
                CornerRadius="15"
                PathData="{StaticResource Bookmark}" 
 			      IconHeight="56"
@@ -110,7 +110,7 @@
                Orientation="Vertical"
                FontSize="30"/>
             <controls:IconButton 
-               Text="{StaticResource LabelAusbildung}" 
+               Text="{DynamicResource LabelAusbildung}" 
                CornerRadius="15" 
                PathData="{StaticResource Ausbildung}" 
 			      IconHeight="56"
@@ -133,7 +133,7 @@
                FontSize="30"/>
 		 
            <controls:IconButton 
-               Text="{StaticResource LabelQualifikation}"
+               Text="{DynamicResource LabelQualifikation}"
                CornerRadius="15" 
                PathData="{StaticResource Qualifikation}"
 				  IconHeight="56"
@@ -155,7 +155,7 @@
 				  FontSize="30"/>
 		 
           <controls:IconButton 
-            Text="{StaticResource LabelSozialeMedien}"
+            Text="{DynamicResource LabelSozialeMedien}"
             CornerRadius="15" 
             PathData="{StaticResource linkeln}" 
 				 IconHeight="56"
@@ -178,7 +178,7 @@
             BorderThickness="2"/>
 		 
           <controls:IconButton 
-            Text="{StaticResource LabelTätigkeiten}" 
+            Text="{DynamicResource LabelTätigkeiten}" 
             CornerRadius="15" 
             Width="255" 
             Height="180" 
@@ -201,7 +201,7 @@
             FontSize="30"/>
 		 
           <controls:IconButton
-            Text="{StaticResource LabelInteressen}"
+            Text="{DynamicResource LabelInteressen}"
             CornerRadius="15" 
             PathData="{StaticResource color-pallete}" 
 			   IconHeight="56"
@@ -224,7 +224,7 @@
             Orientation="Vertical"/>
 		 
           <controls:IconButton 
-            Text="{StaticResource LabelKonfigurationen}" 
+            Text="{DynamicResource LabelKonfigurationen}" 
             CornerRadius="15" 
             Width="255" 
             Height="180" 

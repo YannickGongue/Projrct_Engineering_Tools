@@ -23,6 +23,9 @@ namespace EngineeringToolsCV_1.Language
 				case "en-US":
 					file = "Language.en.xaml";
 					break;
+				case "fr-FR":
+					file = "Language.fr.xaml";
+					break;
 				default:
 					throw new NotSupportedException("Unsupported language: " + cultureCode);
 			}

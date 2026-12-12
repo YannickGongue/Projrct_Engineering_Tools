@@ -51,9 +51,9 @@ namespace EngineeringToolsCV_1.ViewModels
             {
                 this.selectedCulture = value;
                 OnPropertyChanged(nameof(SelectedCulture));
-				if (value != null)
+				   if (value != null)
 					_languageService.SetLanguage(value.Id);
-			}
+			   }
 		}
 
         public ObservableCollection<Culture> CultureList
@@ -121,8 +121,6 @@ namespace EngineeringToolsCV_1.ViewModels
 
             var culture = CultureList[0];
             SelectedCulture = culture;
-			   //this._languageService.SetLanguage(culture.Id);
-
 
 			_navigationstore.CurrentViewModelChanged += OnCurrentViewModelChanged;
         }

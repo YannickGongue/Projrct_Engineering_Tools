@@ -44,7 +44,7 @@
             VerticalAlignment="Top"/>
         
           <TextBlock
-            Text="{StaticResource TxtBerufserfahrung}" 
+            Text="{DynamicResource TxtBerufserfahrung}" 
             VerticalAlignment ="Top" 
             HorizontalAlignment="Center"  
             FontSize="22"
@@ -87,7 +87,7 @@
                 BorderBrush="Gray" 
                 BorderThickness="2" 
                 Height="40" 
-                Text="{StaticResource ButtonSpeichern}"
+                Text="{DynamicResource ButtonSpeichern}"
                 PathData="{StaticResource Save}" 
                 Background="RoyalBlue" 
                 Foreground="AliceBlue"  
@@ -104,7 +104,7 @@
                 BorderBrush="Gray" 
                 BorderThickness="2" 
                 Height="40" 
-                Text="{StaticResource ButtonDelete}"
+                Text="{DynamicResource ButtonDelete}"
                 PathData="{StaticResource Cancel-Icon}"
                 Background="RoyalBlue" 
                 Foreground="AliceBlue"  
@@ -183,7 +183,7 @@
                     Controls:CornerRadiusSetter.CornerRadius="7"/>
                 
                  <Label
-                   Content="{StaticResource LabelUnternehmen}"
+                   Content="{DynamicResource LabelUnternehmen}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="300"
@@ -203,7 +203,7 @@
                    MaxLength="250"/>
 
                  <CheckBox                  
-                   Content="{StaticResource ChekboxTätig}"
+                   Content="{DynamicResource ChekboxTätig}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="500"
@@ -213,7 +213,7 @@
                    />
 
                  <Label                   
-                   Content="{StaticResource LabelStartDatum}"
+                   Content="{DynamicResource LabelStartDatum}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="300"
@@ -240,7 +240,7 @@
                    SelectedDateFormat="Short"/>
 
                  <Label        
-                   Content="{StaticResource LabelEndDatum}"
+                   Content="{DynamicResource LabelEndDatum}"
                    HorizontalAlignment="Right"
                    VerticalAlignment="Top"
                    Width="300"
@@ -271,7 +271,7 @@
                    SelectedItem="{Binding Path=SelOrtTyp}"/>
 
                  <Label
-                   Content="{StaticResource LabelStandort}"
+                   Content="{DynamicResource LabelStandort}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -279,7 +279,7 @@
                   />
 
                  <Label
-                   Content="{StaticResource LabelSkills}"
+                   Content="{DynamicResource LabelSkills}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="100"
@@ -302,7 +302,7 @@
                     MaxLength="250"/>
                 
                  <Label
-                  Content="{StaticResource LabelOrtTyp}"
+                  Content="{DynamicResource LabelOrtTyp}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"
@@ -312,7 +312,7 @@
                
 
                  <Label
-                   Content="{StaticResource LabelBeschreibung}"
+                   Content="{DynamicResource LabelBeschreibung}"
                    HorizontalAlignment="Left"
                    VerticalAlignment="Top"
                    Width="200"

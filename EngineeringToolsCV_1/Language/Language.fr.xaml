@@ -1,0 +1,87 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=System.Runtime">
+
+	<!-- Tableau de bord -->
+	<system:String x:Key="LabelInformation">Informations</system:String>
+	<system:String x:Key="LabelBerufserfahrung">Expérience professionnelle</system:String>
+	<system:String x:Key="LabelProjekt">Projet</system:String>
+	<system:String x:Key="LabelAusbildung">Formation</system:String>
+	<system:String x:Key="LabelQualifikation">Qualifications</system:String>
+	<system:String x:Key="LabelSozialeMedien">Réseaux sociaux</system:String>
+	<system:String x:Key="LabelTätigkeiten">Activités</system:String>
+	<system:String x:Key="LabelInteressen">Centres d’intérêt</system:String>
+	<system:String x:Key="LabelKonfigurationen">Configurations</system:String>
+	<system:String x:Key="LabelStart">Accueil</system:String>
+
+	<!-- Connexion -->
+	<system:String x:Key="LabelBenutzername">Nom d’utilisateur* :</system:String>
+	<system:String x:Key="LabelPasswort">Mot de passe* :</system:String>
+	<system:String x:Key="LabelPasswortBestätig">Confirmer le mot de passe* :</system:String>
+	<system:String x:Key="LabelEmailAdresse">Adresse e-mail :</system:String>
+	<system:String x:Key="LabelEmail Adresse">Adresse e-mail :</system:String>
+	<system:String x:Key="LabelBenutzernameAngeben">Saisissez votre nom d’utilisateur et votre mot de passe</system:String>
+	<system:String x:Key="LabelPasswordAnzeigen">Afficher le mot de passe</system:String>
+	<system:String x:Key="LinkButtonBenutzerRegistrieren">Inscrire un utilisateur</system:String>
+	<system:String x:Key="LinkButtonBenutzerResetzen">Réinitialiser l’utilisateur</system:String>
+	<system:String x:Key="TextStartSeite">Créez votre meilleur CV</system:String>
+	<system:String x:Key="HyperlinkPasswordVergessen">Mot de passe oublié</system:String>
+	<system:String x:Key="HyperlinkUserRegistrieren">Inscrire un utilisateur</system:String>
+
+	<!-- Données personnelles -->
+	<system:String x:Key="LabelPersonalData">Données personnelles</system:String>
+	<system:String x:Key="LabelTitle">Civilité* :</system:String>
+	<system:String x:Key="LabelNachname">Nom* :</system:String>
+	<system:String x:Key="LabelVorname">Prénom* :</system:String>
+	<system:String x:Key="LabelEmail">E-mail* :</system:String>
+	<system:String x:Key="LabelStraße">Rue* :</system:String>
+	<system:String x:Key="LabelStraßnummer">Numéro de rue* :</system:String>
+	<system:String x:Key="LabelPostleitzahl">Code postal* :</system:String>
+	<system:String x:Key="LabelStadt">Ville* :</system:String>
+	<system:String x:Key="LabelGeburtsdatum">Date de naissance* :</system:String>
+	<system:String x:Key="LabelGeburtsort">Lieu de naissance* :</system:String>
+	<system:String x:Key="ButtonAbbrechen">Annuler</system:String>
+	<system:String x:Key="ButtonSpeichern">Enregistrer</system:String>
+	<system:String x:Key="ButtonEditieren">Modifier</system:String>
+	<system:String x:Key="ButtonSuchen">Rechercher</system:String>
+	<system:String x:Key="Buttonhinzufügen">Ajouter</system:String>
+	<system:String x:Key="ButtonEntfernen">Supprimer</system:String>
+	<system:String x:Key="ButtonStarten">Démarrer</system:String>
+	<system:String x:Key="ButtonResetzen">Réinitialiser</system:String>
+	<system:String x:Key="ButtonRegistrieren">S’inscrire</system:String>
+	<system:String x:Key="ButtonAnmelden">Se connecter</system:String>
+	<system:String x:Key="ButtonFotoHerunterladen">Charger une photo</system:String>
+	<system:String x:Key="ButtonSenden">Envoyer à la liste</system:String>
+
+	<system:String x:Key="GroupLabelPersonalDaten">Données personnelles</system:String>
+	<system:String x:Key="ListLabelPerson">Personnes</system:String>
+	<system:String x:Key="LabelServerType">Type de serveur :</system:String>
+	<system:String x:Key="LabelServerName">Nom du serveur :</system:String>
+	<system:String x:Key="LabelAuthentifizierung">Authentification :</system:String>
+	<system:String x:Key="ButtonVerbindung">Connecter</system:String>
+
+	<!-- Expérience professionnelle -->
+	<system:String x:Key="GrTitel">Modifier l’expérience professionnelle</system:String>
+	<system:String x:Key="LabelTitel">Intitulé*</system:String>
+	<system:String x:Key="LabelBeschäftigung">Type de contrat*</system:String>
+	<system:String x:Key="LabelUnternehmen">Entreprise ou organisation</system:String>
+	<system:String x:Key="ChekboxTätig">J’occupe actuellement ce poste</system:String>
+	<system:String x:Key="LabelStartDatum">Date de début*</system:String>
+	<system:String x:Key="LabelEndDatum">Date de fin*</system:String>
+	<system:String x:Key="LabelStandort">Lieu*</system:String>
+	<system:String x:Key="LabelOrtTyp">Type de lieu*</system:String>
+	<system:String x:Key="LabelBeschreibung">Description</system:String>
+	<system:String x:Key="LabelSkills">Compétences</system:String>
+	<system:String x:Key="LabelBerufsEmail">E-mail*</system:String>
+
+	<system:String x:Key="TxtBerufserfahrung">Expérience professionnelle</system:String>
+	<system:String x:Key="txtProfil">Profil</system:String>
+	<system:String x:Key="txtProjekt">Projet</system:String>
+	<system:String x:Key="txtQualifikation">Qualifications</system:String>
+	<system:String x:Key="txtSocialeMedia">Réseaux sociaux</system:String>
+	<system:String x:Key="txtFormation">Formation</system:String>
+	<system:String x:Key="txtInteressen">Centres d’intérêt</system:String>
+	<system:String x:Key="txtActivities">Activités</system:String>
+	<system:String x:Key="txtConfiguration">Configuration</system:String>
+	<system:String x:Key="ButtonDelete">Supprimer l’expérience professionnelle</system:String>
+</ResourceDictionary>
