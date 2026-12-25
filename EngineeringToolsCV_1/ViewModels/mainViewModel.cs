@@ -114,9 +114,9 @@ namespace EngineeringToolsCV_1.ViewModels
 
             cultureList = new ObservableCollection<Culture>()
             {
-               new Culture() { Name = "Deutsche", Id = "de-DE"  },
-               new Culture() { Name = "English", Id = "en-US" },
-               new Culture() { Name = "Französisch", Id = "fr-FR" }
+               new Culture() { Name = "de", Id = "de-DE"  },
+               new Culture() { Name = "en", Id = "en-EN" },
+               new Culture() { Name = "fr", Id = "fr-FR" }
             };
 
             var culture = CultureList[0];

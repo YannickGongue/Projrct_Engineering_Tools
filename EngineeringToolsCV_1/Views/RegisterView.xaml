@@ -51,7 +51,7 @@
                 <RowDefinition Height="50" />
             </Grid.RowDefinitions>
             <TextBlock 
-                Text="User registrieren" 
+                Text="{DynamicResource LinkButtonBenutzerRegistrieren}" 
                 Width="120" Height="30" 
                 HorizontalAlignment="Left" 
                 VerticalAlignment="Top" 
@@ -91,17 +91,17 @@
                 Style="{StaticResource LabelStyle}" 
                 Grid.Column="0" 
                 Grid.Row="1" 
-                Content="{StaticResource LabelBenutzername}" 
+                Content="{DynamicResource LabelBenutzername}" 
                 Margin="5,2,0,0"/>
             <Label 
                 Style="{StaticResource LabelStyle}" 
                 Grid.Column="0" 
                 Grid.Row="2" 
-                Content="{StaticResource LabelPasswort}"
+                Content="{DynamicResource LabelPasswort}"
                 Margin="5,2,0,0"/>
             <Label 
                 Style="{StaticResource LabelStyle}"
-                Content="{StaticResource LabelPasswortBestätig}" 
+                Content="{DynamicResource LabelPasswortBestätig}" 
                 Grid.Row="3" Grid.Column="0"  
                 Margin="5,2,0,0" 
                 Width="240" 
@@ -109,7 +109,7 @@
                 FontSize="26"/>
             <Label
                 Style="{StaticResource LabelStyle}" 
-                Content="{StaticResource LabelEmail Adresse}" 
+                Content="{DynamicResource LabelEmailAdresse}" 
                 Grid.Row="4" 
                 Grid.Column="0" 
                 Margin="5,2,0,0" 
@@ -147,7 +147,7 @@
                 Width="120" 
                 Height="40" 
                 PathData="{StaticResource Cancel-Icon}" 
-                Text="{StaticResource ButtonAbbrechen}" 
+                Text="{DynamicResource ButtonAbbrechen}" 
                 Background="RoyalBlue" 
                 Foreground="AliceBlue" 
                 BorderBrush="Gray" 
@@ -163,7 +163,7 @@
                 CornerRadius="7" 
                 Width="120" 
                 Height="40" 
-                Text="{StaticResource ButtonRegistrieren}" 
+                Text="{DynamicResource ButtonRegistrieren}" 
                 PathData="{StaticResource register}"
                 Background="RoyalBlue" 
                 Foreground="AliceBlue" 

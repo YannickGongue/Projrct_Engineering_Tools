@@ -20,7 +20,7 @@ namespace EngineeringToolsCV_1.Language
 				case "de-DE":
 					file = "Language.de.xaml";
 					break;
-				case "en-US":
+				case "en-EN":
 					file = "Language.en.xaml";
 					break;
 				case "fr-FR":

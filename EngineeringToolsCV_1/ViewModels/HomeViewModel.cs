@@ -25,7 +25,6 @@ namespace EngineeringToolsCV_1.ViewModels
         private MUser _mUser;
         private IImageService _imageService;
         private IUserInfo _userInfo;
-        private LanguageService _SwitchLanguage;
 
 		  private string displayedImagePath = @"C:\...\Images\job-portfolio.png"; 
         public ICommand NavigateLoginCommand { get; }
@@ -63,7 +62,6 @@ namespace EngineeringToolsCV_1.ViewModels
 			  this._mUser = mUser;
 			  this._FiledialogService = fileDialogService;
            
-           this._SwitchLanguage = new LanguageService();
 
 			NavigateLoginCommand = new NavigateCommand<LoginViewModel>(
                 new LayoutNavigationService<LoginViewModel>(navigationStore,
@@ -79,7 +77,6 @@ namespace EngineeringToolsCV_1.ViewModels
                                          this._mStudentInformations,
                                          this._mStudentWorkInfo ),
                 this._navigationBarService.CreateNavigationBar("Home")));
-            this._SwitchLanguage.SetLanguage("en-US");
 		}
     }
 }

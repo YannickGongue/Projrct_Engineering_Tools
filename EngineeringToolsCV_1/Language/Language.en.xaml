@@ -16,7 +16,7 @@
     <system:String x:Key="LabelBenutzername">Username* :</system:String>
     <system:String x:Key="LabelPasswort">Password* :</system:String>
     <system:String x:Key="LabelPasswortBestätig">Passwort confirm* :</system:String>
-    <system:String x:Key="LabelEmail Adresse">Email Adress* :</system:String>
+    <system:String x:Key="LabelEmailAdresse">Email Address* :</system:String>
     <system:String x:Key="LabelBenutzernameAngeben">Enter username and password</system:String>
     <system:String x:Key="LabelPasswordAnzeigen">show password</system:String>
     <system:String x:Key="LinkButtonBenutzerRegistrieren">Register users</system:String>

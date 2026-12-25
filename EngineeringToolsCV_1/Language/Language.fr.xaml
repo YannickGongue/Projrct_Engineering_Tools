@@ -19,7 +19,6 @@
 	<system:String x:Key="LabelPasswort">Mot de passe* :</system:String>
 	<system:String x:Key="LabelPasswortBestätig">Confirmer le mot de passe* :</system:String>
 	<system:String x:Key="LabelEmailAdresse">Adresse e-mail :</system:String>
-	<system:String x:Key="LabelEmail Adresse">Adresse e-mail :</system:String>
 	<system:String x:Key="LabelBenutzernameAngeben">Saisissez votre nom d’utilisateur et votre mot de passe</system:String>
 	<system:String x:Key="LabelPasswordAnzeigen">Afficher le mot de passe</system:String>
 	<system:String x:Key="LinkButtonBenutzerRegistrieren">Inscrire un utilisateur</system:String>

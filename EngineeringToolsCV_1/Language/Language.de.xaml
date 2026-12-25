@@ -20,7 +20,7 @@ Projekt</system:String>
     <system:String x:Key="LabelBenutzername">Benutzername* :</system:String>
     <system:String x:Key="LabelPasswort">Passwort* :</system:String>
     <system:String x:Key="LabelPasswortBestätig">Passwort bestätigen</system:String>
-    <system:String x:Key="LabelEmailAdresse">Email Adresse</system:String>
+    <system:String x:Key="LabelEmailAdresse">E-Mail-Adresse* :</system:String>
     <system:String x:Key="LabelBenutzernameAngeben">Benutzername und passwort angeben</system:String>
     <system:String x:Key="LabelPasswordAnzeigen">passwort anzeigen</system:String>
     <system:String x:Key="LinkButtonBenutzerRegistrieren">Benutzer registrieren</system:String>
